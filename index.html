@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f1e7">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/starling-favicon.png">
+  <meta name="description" content="StarLing Café — a little pause, a lovely cup. Good coffee, warm moments, and a little space to unwind.">
+  <title>StarLing Café | A Little Pause. A Lovely Cup.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/starling-hero.webp" media="(min-width: 801px)" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/starling-hero-mobile.webp" media="(max-width: 800px)" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/starling-logo.webp">
+  <link rel="stylesheet" href="style.css">
+  <noscript><style>.curtain-reveal{display:none!important}.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- The opening curtain is a decorative intro layer. -->
+  <div class="curtain-reveal" aria-hidden="true">
+    <div class="curtain-panel curtain-panel--left"><span class="curtain-tassel"></span></div>
+    <div class="curtain-panel curtain-panel--right"><span class="curtain-tassel"></span></div>
+    <div class="curtain-star">✦</div>
+  </div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#home" aria-label="StarLing Café home">
+      <img src="assets/starling-logo.webp" alt="StarLing Café forest-green bird and coffee emblem">
+    </a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="siteNav">
+      <span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a class="nav-link is-current" href="#home">Home</a>
+      <a class="nav-link nav-soon" href="#menu" data-coming="Our menu"><span>Menu</span><small>Coming soon</small></a>
+      <a class="nav-link" href="our-story.html"><span>Our Story</span></a>
+      <a class="nav-link nav-soon" href="#gallery" data-coming="Our gallery"><span>Gallery</span><small>Coming soon</small></a>
+      <a class="nav-link" href="#contact">Contact</a>
+    </nav>
+    <a class="header-order" href="#order" data-order>
+      <span class="bag-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg></span>
+      <span>Order Online</span><span class="arrow" aria-hidden="true">↗</span>
+    </a>
+  </header>
+
+  <main id="main">
+    <!-- 01 / Grand welcome -->
+    <section class="hero" id="home" aria-labelledby="heroTitle">
+      <div class="hero-image" role="img" aria-label="Sunlit café interior with velvet curtains, a latte and a croissant"></div>
+      <div class="hero-vignette"></div>
+      <div class="hero-grain"></div>
+      <div class="hero-sparkles" aria-hidden="true">
+        <span class="hero-sparkle hero-sparkle--one">✦</span>
+        <span class="hero-sparkle hero-sparkle--two">✧</span>
+        <span class="hero-sparkle hero-sparkle--three">✦</span>
+        <span class="hero-ambient-glow"></span>
+      </div>
+      <div class="hero-content page-width">
+        <div class="eyebrow hero-eyebrow"><span class="eyebrow-star">✦</span> A LITTLE MOMENT, JUST FOR YOU</div>
+        <h1 id="heroTitle">A little pause.<br><em>A lovely cup.</em></h1>
+        <p class="hero-copy">Good coffee, warm moments, and a little space to unwind. Find your own rhythm at StarLing.</p>
+        <div class="hero-actions">
+          <a class="button button--cream" href="#order" data-order>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h15l-1.2 8a2 2 0 0 1-2 1.7H7.2a2 2 0 0 1-2-1.7L4 10Z"/><path d="M19 12h1a2 2 0 1 1 0 4h-2M8 6c0-1.1 1-1.5 1-2.5M13 6c0-1.1 1-1.5 1-2.5"/></svg>
+            Order Online <span class="button-arrow">↗</span>
+          </a>
+          <a class="button button--outline" href="#feeling">Discover StarLing <span class="button-arrow">↓</span></a>
+        </div>
+        <div class="hero-signoff"><span></span> COFFEE&nbsp; · &nbsp;COMFORT&nbsp; · &nbsp;COMPANY</div>
+      </div>
+      <div class="hero-side-note" aria-hidden="true">A GOOD PLACE TO BE</div>
+      <div class="hero-scroll" aria-hidden="true"><span></span> SCROLL TO EXPLORE</div>
+    </section>
+
+    <!-- A small moving brand ribbon -->
+    <div class="ticker" aria-label="Coffee, comfort and company">
+      <div class="ticker-track">
+        <span>COFFEE WITH A LITTLE MAGIC</span><b>✦</b><span>MAKE ROOM FOR SLOW MOMENTS</span><b>✦</b><span>GOOD THINGS ARE BREWING</span><b>✦</b>
+        <span>COFFEE WITH A LITTLE MAGIC</span><b>✦</b><span>MAKE ROOM FOR SLOW MOMENTS</span><b>✦</b><span>GOOD THINGS ARE BREWING</span><b>✦</b>
+      </div>
+    </div>
+
+    <!-- 02 + 03 / Coming soon cards -->
+    <section class="soon-section section-pad" aria-label="Coming soon at StarLing">
+      <div class="section-heading reveal">
+        <p class="eyebrow eyebrow--green">A LITTLE SOMETHING TO LOOK FORWARD TO</p>
+        <h2>Lovely things<br><em>are on their way.</em></h2>
+      </div>
+      <div class="soon-grid page-width">
+        <article class="soon-card soon-card--menu tilt-card reveal" id="menu">
+          <div class="card-index">02 <span> / THE MENU</span></div>
+          <div class="soon-copy">
+            <span class="pill"><i></i> Coming soon</span>
+            <h3>Good things<br>are <em>brewing.</em></h3>
+            <p>We're putting together a menu full of little favourites. Worth the wait, we promise.</p>
+            <a href="#menu" class="text-link" data-coming="Our menu">A taste of what's next <span>↗</span></a>
+          </div>
+          <div class="menu-art" aria-hidden="true">
+            <div class="art-halo"></div><div class="art-star art-star--one">✦</div><div class="art-star art-star--two">✧</div>
+            <div class="art-cup"><span class="art-coffee"></span><span class="art-cup-star">✦</span><span class="art-handle"></span></div>
+            <div class="art-saucer"></div><div class="art-bean"></div>
+          </div>
+          <span class="card-orbit" aria-hidden="true"></span>
+        </article>
+
+        <article class="soon-card soon-card--story tilt-card reveal" id="story">
+          <div class="card-index">03 <span> / OUR STORY</span></div>
+          <div class="soon-copy">
+            <span class="pill pill--light"><i></i> Coming soon</span>
+            <h3>A little more<br><em>star magic.</em></h3>
+            <p>Every lovely place has a story. Ours is still unfolding, one small moment at a time.</p>
+            <a href="#story" class="text-link text-link--light" data-coming="Our story">Stay curious <span>↗</span></a>
+          </div>
+          <div class="story-art" aria-hidden="true">
+            <div class="story-orbit story-orbit--one"></div><div class="story-orbit story-orbit--two"></div>
+            <div class="story-planet"><span>✦</span></div><div class="story-moon"></div>
+            <span class="story-spark story-spark--a">✦</span><span class="story-spark story-spark--b">✧</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 04 / Text-led brand feeling. No photography in this section. -->
+    <section class="feeling-section section-pad" id="feeling" aria-labelledby="feelingTitle">
+      <div class="feeling-inner page-width">
+        <div class="feeling-copy reveal">
+          <p class="eyebrow eyebrow--green"><span>04</span> &nbsp; THE STARLING FEELING</p>
+          <h2 id="feelingTitle">Not just a coffee stop.<br><em>A softer kind of pause.</em></h2>
+          <p class="feeling-lead">Some days call for a little more than coffee.</p>
+          <p class="feeling-body">A place to catch up, take a breath, or let a good conversation run a little longer. That's the feeling we're creating at StarLing: warm little moments, made room for.</p>
+          <a class="inline-link" href="#contact">Come say hello <span>↗</span></a>
+        </div>
+        <div class="feeling-art reveal" aria-label="A gently floating illustrated coffee cup surrounded by orbiting stars" role="img">
+          <div class="art-stage">
+            <div class="stage-glow"></div>
+            <div class="orbit orbit--back"></div><div class="orbit orbit--mid"></div><div class="orbit orbit--front"></div>
+            <div class="floating-star floating-star--one">✦</div><div class="floating-star floating-star--two">✧</div><div class="floating-star floating-star--three">✦</div>
+            <div class="floating-bean floating-bean--one"></div><div class="floating-bean floating-bean--two"></div>
+            <div class="steam-lines"><i></i><i></i><i></i></div>
+            <div class="cup-3d"><div class="cup-top"><div class="coffee-surface"><span>✿</span></div></div><div class="cup-body"><span class="cup-mark">✦</span></div><div class="cup-handle"></div></div>
+            <div class="cup-shadow"></div>
+            <div class="stage-caption"><span>TAKE YOUR TIME</span><i>✦</i><span>ENJOY THE LITTLE THINGS</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / Brand values -->
+    <section class="values-section section-pad">
+      <div class="values-head page-width reveal">
+        <p class="eyebrow eyebrow--green">THE LITTLE THINGS MATTER</p>
+        <h2>Made for the <em>in-between.</em></h2>
+        <p class="values-intro">The moments between plans. The chats that run late. The cup you didn't know you needed.</p>
+      </div>
+      <div class="values-grid page-width">
+        <article class="value-card reveal"><span class="value-number">01</span><div class="value-icon value-icon--cup"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M13 26h34l-3 24H18l-5-24Z"/><path d="M47 31h4a7 7 0 0 1 0 14h-5M23 17c-4-5 4-6 0-11M35 17c-4-5 4-6 0-11"/></svg></div><h3>A good little brew</h3><p>For the first sip, the last sip, and every lovely one in between.</p></article>
+        <article class="value-card reveal"><span class="value-number">02</span><div class="value-icon value-icon--sun">✧</div><h3>Room to slow down</h3><p>A gentle reminder that not every moment needs to be rushed.</p></article>
+        <article class="value-card reveal"><span class="value-number">03</span><div class="value-icon value-icon--heart">♡</div><h3>Better together</h3><p>Because the nicest moments are often the ones we share.</p></article>
+      </div>
+    </section>
+
+    <!-- 06 / Contact invitation. Real contact details can be added later. -->
+    <section class="contact-section section-pad" id="contact">
+      <div class="contact-panel page-width reveal">
+        <div class="contact-deco contact-deco--left" aria-hidden="true">✦</div><div class="contact-deco contact-deco--right" aria-hidden="true">✧</div>
+        <p class="eyebrow eyebrow--gold">WE'D LOVE TO HEAR FROM YOU</p>
+        <h2>Have a little<br><em>something to say?</em></h2>
+        <p>Questions, kind words, or a plan to stop by. There's always room for a hello.</p>
+        <div class="contact-actions"><a href="#contact" class="button button--cream button--dark-text" data-contact>Get in touch <span class="button-arrow">↗</span></a><a href="#order" class="button button--outline" data-order>Order Online <span class="button-arrow">↗</span></a></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- A small Rate Us moment. The interaction is a front-end preview until a public review destination is connected. -->
+  <section class="rate-section" aria-labelledby="rateTitle">
+    <div class="rate-card page-width reveal">
+      <div class="rate-mark" aria-hidden="true">✦</div>
+      <div class="rate-copy">
+        <p class="eyebrow eyebrow--green">A LITTLE LOVE GOES BOTH WAYS</p>
+        <h2 id="rateTitle">Enjoyed your <em>StarLing moment?</em></h2>
+        <p>Your kind words help our little corner grow. Leave us a few stars when you visit.</p>
+      </div>
+      <div class="rate-action">
+        <div class="rating-stars" role="group" aria-label="Choose a preview rating from one to five stars">
+          <button type="button" class="rating-star" data-rating="1" aria-label="1 star" aria-pressed="false">★</button>
+          <button type="button" class="rating-star" data-rating="2" aria-label="2 stars" aria-pressed="false">★</button>
+          <button type="button" class="rating-star" data-rating="3" aria-label="3 stars" aria-pressed="false">★</button>
+          <button type="button" class="rating-star" data-rating="4" aria-label="4 stars" aria-pressed="false">★</button>
+          <button type="button" class="rating-star" data-rating="5" aria-label="5 stars" aria-pressed="false">★</button>
+        </div>
+        <button class="rate-submit" id="ratingSubmit" type="button" disabled>Rate your visit <span>↗</span></button>
+        <small id="ratingHint" aria-live="polite">Pick a star to leave a little love.</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 / Final footer -->
+  <footer class="site-footer" id="footer">
+    <div class="footer-main page-width">
+      <div class="footer-brand-block"><a href="#home" aria-label="StarLing Café home"><img src="assets/starling-logo.webp" alt="StarLing Café forest-green bird and coffee emblem"></a><p>A little pause. A lovely cup.</p><span class="footer-micro">COFFEE · COMFORT · COMPANY</span></div>
+      <div class="footer-col"><h3>Explore</h3><a href="#home">Home</a><a href="#menu" data-coming="Our menu">Menu <small>Coming soon</small></a><a href="our-story.html">Our Story</a><a href="#gallery" data-coming="Our gallery">Gallery <small>Coming soon</small></a></div>
+      <div class="footer-col"><h3>Say hello</h3><a href="#contact" data-contact>Contact</a><a href="#order" data-order>Order Online</a><span class="footer-muted">Contact details will be added soon.</span></div>
+      <div class="footer-note-card"><span class="note-star">✦</span><p>Save a little<br><em>space for joy.</em></p><span class="note-line"></span><small>SEE YOU SOON</small></div>
+    </div>
+    <div class="footer-bottom page-width"><span>© <span id="year"></span> StarLing Café. All little moments reserved.</span><a href="#top">Back to top ↑</a><span>Made with a little extra care.</span></div>
+  </footer>
+
+  <button class="back-top" id="backTop" type="button" aria-label="Back to top">↑</button>
+
+  <div class="modal-backdrop" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalMessage" aria-hidden="true">
+    <div class="info-modal"><button class="modal-close" id="modalClose" type="button" aria-label="Close dialog">×</button><span class="modal-mark">✦</span><p class="eyebrow eyebrow--green">A LITTLE NOTE FROM STARLING</p><h2 id="modalTitle">Coming soon</h2><p id="modalMessage">We're getting something lovely ready.</p><button class="button button--green" id="modalOkay" type="button">Lovely, got it</button></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
